@@ -1,0 +1,23 @@
+leaders:
+  - name: Alexander Iliev
+    email: alexander.iliev@owasp.org
+  - name: Michael Asamoah
+    email: michael.asamoah@owasp.org
+location:
+  country: USA
+  country_code: US
+  region: Illinois
+  city: Des Plaines
+  latitude: 42.0415823
+  longitude: -87.8873916
+meetup_group: owasp-des-plaines-chapter
+name: OWASP Des Plaines
+repositories:
+  - name: www-chapter-des-plaines
+    url: https://github.com/OWASP/www-chapter-des-plaines
+    description: OWASP Foundation Web Repository
+tags:
+  - event-tag
+  - custom-tag-1
+  - custom-tag-2
+website: https://owasp.org/www-chapter-des-plaines
